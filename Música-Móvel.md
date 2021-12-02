@@ -6,7 +6,10 @@ Projetos em experimentação:
 
 - Fatiador e sequenciador de samples (experimentando em uma pista)
 
-- Fatiador e sequenciador multipistas
+- Fatiador e sequenciador multipistas:
+
+[http://cristianofigo.github.io/musica_movel_web/](http://cristianofigo.github.io/musica_movel_web/)
+
 
  
 
