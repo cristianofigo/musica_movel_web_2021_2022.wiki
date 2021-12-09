@@ -12,7 +12,7 @@ function draw() {
 }
 ```
 
-## Iniciando com editor P5;js online
+## Iniciando com editor P5.js online
 
 Fazer conta e logar no editor online:
 
