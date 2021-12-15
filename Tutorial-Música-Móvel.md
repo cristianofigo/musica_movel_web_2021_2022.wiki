@@ -65,9 +65,11 @@ _Figura 8;_
 
 Antes mesmo do ``Function setup()``, precisamos dizer que estamos lidando com algo referente a biblioteca do Tone.js e que é um “player” de lá, adicionando um ``Tone.Player()``. Dentro desse parêntesis, iremos colocar o “nomedoaudio.formato” que foi feito upload (Figura 7) e em seguida, o enviaremos para o canal Master de áudio (.toMaster).  (Figura 9). 
 
-```let musica = new```
+```
+let musica = new
 
-```Tone.Player(“nomedoseuaudio.formato”).toMaster();```
+Tone.Player(“nomedoseuaudio.formato”).toMaster();
+```
 
 ![](https://i.imgur.com/hQjVIN0.png)
 
@@ -75,11 +77,13 @@ _Figura 9: Note que o nome do meu audio está escrito da mesma forma que no arqu
 
 Por último, diremos que a condição de que a nossa “musica” inicie automaticamente (.autostart) é verdadeira (true); dessa forma, nossa “musica” irá tocar ao apertar o botão “play” no canto superior esquerdo (Figura 10).
 
-`let musica = new`
+```
+let musica = new
 
-`Tone.Player(“nomedoseuaudio.formato”).toMaster;`
+Tone.Player(“nomedoseuaudio.formato”).toMaster;
 
-`musica.autostart = true;`
+musica.autostart = true;
+```
 
 ![](https://i.imgur.com/NwJy17B.png)
 
