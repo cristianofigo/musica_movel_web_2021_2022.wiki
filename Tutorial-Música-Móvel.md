@@ -75,16 +75,22 @@ _Figura 9: Note que o nome do meu audio está escrito da mesma forma que no arqu
 
 Por último, diremos que a condição de que a nossa “musica” inicie automaticamente (.autostart) é verdadeira (true); dessa forma, nossa “musica” irá tocar ao apertar o botão “play” no canto superior esquerdo (Figura 10).
 
-```let musica = new```
+````let musica = new````
 
-```Tone.Player(“nomedoseuaudio.formato”).toMaster;```
+````Tone.Player(“nomedoseuaudio.formato”).toMaster;````
 
-```musica.autostart = true;```
+````musica.autostart = true;````
 
 ![](https://i.imgur.com/NwJy17B.png)
 
 _Figura 10: Após o código escrito, basta apertar o botão de “Iniciar” que se encontra no canto superior esquerdo;_
 
+
+## Carregando um kit de áudios
+
+## Trabalhando com Tone.Transport (controle do tempo)
+
+## Sincronizando Tone.Transport e function draw(){} com variável global (beat)
 
 
 
