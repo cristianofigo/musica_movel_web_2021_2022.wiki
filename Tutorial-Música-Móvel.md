@@ -1,7 +1,8 @@
 # **Tutorial sobre uso da Tone.js e P5.js**
 
-Explicação do porque, como, etc..
+##Preparando o ambiente do editor p5.js##
 
+#**Criando conta no editor p5.js:**
 ```
 function setup() {
   createCanvas(400, 400);
