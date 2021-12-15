@@ -46,10 +46,12 @@ Ao acessar o site do P5 editor (https://editor.p5js.org/), é possível criar um
 ![](https://i.imgur.com/JEGGoyf.png)
 
 _Figura 6;_
+
 Para fazer com que um áudio toque em seu projeto, primeiro é necessário fazer o upload do arquivo. Para isso, clique na seta que se encontra ao lado do “Sketch.js” (Figura 3) e ao clicar na opção “Sketch files”, selecione a opção “Upload files” (Figura 7). 
 OBS: Essa opção só aparecerá se você estiver com uma conta logada.
 
 ![](https://i.imgur.com/sDmS97X.png)
+
 _Figura 7;_
 
 Clique no arquivo “Sketch.js” para ter acesso a escrita das linhas de código. Após fazer o upload, é necessário criar uma variável para este áudio antes da linha “Function Setup  ()”. O código utilizado será “let” para atribuir a função de variável para um nome em específico; utilizaremos o nome “musica” e diremos que é algo “new” (novo) (Figura 8) . OBS: Não precisa colocar o ponto e virgula após o “new”.
@@ -57,45 +59,39 @@ Clique no arquivo “Sketch.js” para ter acesso a escrita das linhas de códig
 ``let musica = new``
 
 ![](https://i.imgur.com/n5f568l.png)
+
 _Figura 8;_
 
 
+Antes mesmo do ``Function setup()``, precisamos dizer que estamos lidando com algo referente a biblioteca do Tone.js e que é um “player” de lá, adicionando um ``Tone.Player()``. Dentro desse parêntesis, iremos colocar o “nomedoaudio.formato” que foi feito upload (Figura 7) e em seguida, o enviaremos para o canal Master de áudio (.toMaster).  (Figura 9). 
+
+```let musica = new
+
+Tone.Player(“nomedoseuaudio.formato”).toMaster();```
+
+![](https://i.imgur.com/hQjVIN0.png)
+
+_Figura 9: Note que o nome do meu audio está escrito da mesma forma que no arquivo original. Caso queira renomear o nome do audio, basta clicar com o botão direito em cima dele e selecionar a opção “Rename”;_
+
+Por último, diremos que a condição de que a nossa “musica” inicie automaticamente (.autostart) é verdadeira (true); dessa forma, nossa “musica” irá tocar ao apertar o botão “play” no canto superior esquerdo (Figura 10).
+
+```let musica = new
+
+Tone.Player(“nomedoseuaudio.formato”).toMaster;
+musica.autostart = true;```
+
+![](https://i.imgur.com/NwJy17B.png)
+
+_Figura 10: Após o código escrito, basta apertar o botão de “Iniciar” que se encontra no canto superior esquerdo;_
 
 
 
-Para fazer com que um áudio toque em seu projeto, primeiro é necessário fazer o upload do arquivo. Para isso, clique na seta que se encontra ao lado do “Sketch.js” (Figura 3) e ao clicar na opção “Sketch files”, selecione a opção “Upload files” (Figura 7). OBS: Essa opção só aparecerá se você estiver com uma conta logada.
-
-
-```
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-}
-```
 
 
 
-[https://editor.p5js.org/](https://editor.p5js.org/)
-
-## Iniciando com Tone.js no editor P5.js__
 
 
 
-```
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-}
-```
 
 
 
-[https://editor.p5js.org/](https://editor.p5js.org/)
-
-## Iniciando com Tone.js no editor P5.js
