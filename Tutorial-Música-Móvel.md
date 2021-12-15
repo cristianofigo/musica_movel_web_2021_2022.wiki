@@ -8,7 +8,7 @@ Existem 2 sites do P5 que são importantes; o primeiro deles é a Home do P5 ond
 
 O segundo site é o editor propriamente dito: Ao entrar no link https://editor.p5js.org/ , no canto superior direito haverá a opção para trocar o idioma, a opção de “Login” e “Sign up”(Figura 1). O “Login” será para entrar em uma conta já existente; para criar uma conta gratuitamente, basta ir na opção “Sign up” (Figura 2). Lá será possível criar uma conta utilizando um e-mail de sua preferência ou utilizando seus dados do Google ou Github.
 
-
+![](https://flic.kr/p/2mQXcPZ)
 
 ```
 function setup() {
