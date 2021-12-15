@@ -24,9 +24,9 @@ Para adicionar a biblioteca Tone.js no P5, primeiro  é necessário acessar o �
 Após a adição do script, salve seu projeto e reinicie a página para que o p5 carregue a biblioteca do Tone.js.
 
 ![](https://i.imgur.com/7SbUGVF.png)
-_Figura 3: Para abrir as opções extras (index.html), _
-_é necessário clicar primeiramente na seta apontada _
-_para o lado esquerdo “<”;_
+_Figura 3: Para abrir as opções extras (index.html),
+é necessário clicar primeiramente na seta apontada
+para o lado esquerdo “<”;_
 
 
 
