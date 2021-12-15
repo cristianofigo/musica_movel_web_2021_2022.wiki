@@ -2,7 +2,7 @@
 
 ## Preparando o ambiente do editor p5.js
 
-**Criando conta no editor p5.js online**
+**• Criando conta no editor p5.js online**
 
 Existem 2 sites do P5 que são importantes; o primeiro deles é a Home do P5 onde se pode encontrar aulas e códigos com suas explicações e aplicações. O endereço é https://p5js.org/
 
@@ -15,7 +15,7 @@ _Figura 1_
 _Figura 2: Opções para criação uma conta;_
 
 
-**Editando HTML para inserir a library do Tone.js:**
+**• Editando HTML para inserir a library do Tone.js:**
 
 Para adicionar a biblioteca Tone.js no P5, primeiro  é necessário acessar o “index.html”(Figura 3) e apagar a linha que contem a biblioteca “p5.sound.js” (Figura 4) e adicionar o seguinte script do Tone.js (Figura 5): 
 
