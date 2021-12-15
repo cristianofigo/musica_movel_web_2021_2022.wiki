@@ -75,11 +75,11 @@ _Figura 9: Note que o nome do meu audio está escrito da mesma forma que no arqu
 
 Por último, diremos que a condição de que a nossa “musica” inicie automaticamente (.autostart) é verdadeira (true); dessa forma, nossa “musica” irá tocar ao apertar o botão “play” no canto superior esquerdo (Figura 10).
 
-````let musica = new````
+`let musica = new`
 
-````Tone.Player(“nomedoseuaudio.formato”).toMaster;````
+`Tone.Player(“nomedoseuaudio.formato”).toMaster;`
 
-````musica.autostart = true;````
+`musica.autostart = true;`
 
 ![](https://i.imgur.com/NwJy17B.png)
 
