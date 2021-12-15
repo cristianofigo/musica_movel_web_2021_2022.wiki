@@ -28,6 +28,32 @@ _Figura 3: Para abrir as opções extras (index.html),
 é necessário clicar primeiramente na seta apontada
 para o lado esquerdo “<”;_
 
+![](https://i.imgur.com/wMxhRnx.png)
+_Figura 4: Linha do “p5.sound.min.js “a ser apagada e substituída;_ 
+
+![](https://i.imgur.com/mldgPDj.png)
+_Figura 5: A linha 5 foi substituída; antes era “p5.sound.min.js” e agora é “Tone.min.js”;_
+
+
+
+
+
+```
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(220);
+}
+```
+
+
+
+[https://editor.p5js.org/](https://editor.p5js.org/)
+
+## Iniciando com Tone.js no editor P5.js__
+
 
 
 ```
