@@ -1,8 +1,15 @@
 # **Tutorial sobre uso da Tone.js e P5.js**
 
-##Preparando o ambiente do editor p5.js##
+## Preparando o ambiente do editor p5.js
 
-#**Criando conta no editor p5.js:**
+**Criando conta no editor p5.js online**
+
+Existem 2 sites do P5 que são importantes; o primeiro deles é a Home do P5 onde se pode encontrar aulas e códigos com suas explicações e aplicações. O endereço é https://p5js.org/
+
+O segundo site é o editor propriamente dito: Ao entrar no link https://editor.p5js.org/ , no canto superior direito haverá a opção para trocar o idioma, a opção de “Login” e “Sign up”(Figura 1). O “Login” será para entrar em uma conta já existente; para criar uma conta gratuitamente, basta ir na opção “Sign up” (Figura 2). Lá será possível criar uma conta utilizando um e-mail de sua preferência ou utilizando seus dados do Google ou Github.
+
+
+
 ```
 function setup() {
   createCanvas(400, 400);
@@ -13,9 +20,7 @@ function draw() {
 }
 ```
 
-## Iniciando com editor P5.js online
 
-Fazer conta e logar no editor online:
 
 [https://editor.p5js.org/](https://editor.p5js.org/)
 
