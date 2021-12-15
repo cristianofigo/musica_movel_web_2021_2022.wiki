@@ -12,7 +12,15 @@ O segundo site é o editor propriamente dito: Ao entrar no link https://editor.p
 _Figura 1_
 
 ![](https://i.imgur.com/lHPyOY2.png)
-_Figura 2: Opções para criação uma conta; _
+_Figura 2: Opções para criação uma conta;_
+
+
+**Editando HTML para inserir a library do Tone.js:**
+
+Para adicionar a biblioteca Tone.js no P5, primeiro  é necessário acessar o “index.html”(Figura 3) e apagar a linha que contem a biblioteca “p5.sound.js” (Figura 4) e adicionar o seguinte script do Tone.js (Figura 5): 
+
+`<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/13.0.1/Tone.min.js" type="text/javascript"></script>`
+
 
 
 ```
