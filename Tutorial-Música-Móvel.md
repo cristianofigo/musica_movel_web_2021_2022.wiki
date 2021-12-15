@@ -34,10 +34,9 @@ _Figura 4: Linha do “p5.sound.min.js “a ser apagada e substituída;_
 ![](https://i.imgur.com/mldgPDj.png)
 _Figura 5: A linha 5 foi substituída; antes era “p5.sound.min.js” e agora é “Tone.min.js”;_
 
-### Carregando e tocando um áudio
+### • Carregando e tocando um áudio
 
 Ao acessar o site do P5 editor (https://editor.p5js.org/), é possível criar um novo projeto indo no canto superior esquerdo e clicando na opção “File” e depois “New” (Figura 6);
-
 ![](https://i.imgur.com/JEGGoyf.png)
 _Figura 6;_
 Para fazer com que um áudio toque em seu projeto, primeiro é necessário fazer o upload do arquivo. Para isso, clique na seta que se encontra ao lado do “Sketch.js” (Figura 3) e ao clicar na opção “Sketch files”, selecione a opção “Upload files” (Figura 7). 
