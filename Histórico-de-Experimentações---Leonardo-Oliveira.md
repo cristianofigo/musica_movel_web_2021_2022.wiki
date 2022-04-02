@@ -18,7 +18,9 @@
 
 • [19.10.2021] Estudo de visualizador gráfico de onda: https://editor.p5js.org/LeonOliveira/sketches/9rEW0Grn8
 
-• [19.10.2021] Estudo de visualizador gráfico de onda com play/stop gráfico: https://editor.p5js.org/LeonOliveira/sketches/lkkmSRSZW
+• [25.10.2021] Estudo de visualizador gráfico de onda com play/stop gráfico: https://editor.p5js.org/LeonOliveira/sketches/_k0mV1muq
+
+
 
 
 
