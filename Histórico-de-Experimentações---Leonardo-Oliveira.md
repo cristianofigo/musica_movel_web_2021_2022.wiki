@@ -20,13 +20,22 @@
 
 • [25.10.2021] Estudo de visualizador gráfico de onda com play/stop gráfico: https://editor.p5js.org/LeonOliveira/sketches/_k0mV1muq
 
-•
+• [25.10.2021] Estudo de animação gráfica "Flow field": https://editor.p5js.org/LeonOliveira/sketches/ztRCs1I-9 / https://editor.p5js.org/LeonOliveira/sketches/BXpJ6Mbea
 
-•
+• [18.11.2021] [1] Estudo de Tonal.js e Tone.js: https://editor.p5js.org/LeonOliveira/sketches/TU3BJ5shM
 
-•
+• [18.11.2021] [2] Estudo de Tonal.js e Tone.js: https://editor.p5js.org/LeonOliveira/sketches/6K9STEg1_
 
+• [25.11.2021] [3] Estudo de Tonal.js e Tone.js: https://editor.p5js.org/LeonOliveira/sketches/IXcy3uKKH / https://editor.p5js.org/LeonOliveira/sketches/CYYJIpfee
 
+• [02.02.2022] [1] Estudo de Autopan/Pan: https://editor.p5js.org/LeonOliveira/sketches/3wEohwnuF
 
+• [03.02.2022] Estudo de Autofilter/Filter: https://editor.p5js.org/LeonOliveira/sketches/Ko6rzkhBB
+
+• [03.02.2022] Estudo de Tremolo: https://editor.p5js.org/LeonOliveira/sketches/rJsPjSCAD
+
+• [04.02.2022] Estudo de Autopan/Pan, Autofilter/Filter e Tremolo: https://editor.p5js.org/LeonOliveira/sketches/QRJ8nCjsX
+
+• [04.02.2022] Estudo de Autopanner e conectores "chain"/"connect": https://editor.p5js.org/LeonOliveira/sketches/o8gTSwWB-
 
 
