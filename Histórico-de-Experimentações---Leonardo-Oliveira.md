@@ -20,6 +20,12 @@
 
 • [25.10.2021] Estudo de visualizador gráfico de onda com play/stop gráfico: https://editor.p5js.org/LeonOliveira/sketches/_k0mV1muq
 
+•
+
+•
+
+•
+
 
 
 
