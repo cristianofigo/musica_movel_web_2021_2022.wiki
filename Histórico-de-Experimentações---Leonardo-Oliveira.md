@@ -38,4 +38,9 @@
 
 • [04.02.2022] Estudo de Autopanner e conectores "chain"/"connect": https://editor.p5js.org/LeonOliveira/sketches/o8gTSwWB-
 
+• [21.02.2022] Estudo dos marcadores de tempo "Tone Now", "Tone Transport" e "Web Audio API" para metrônomo: https://editor.p5js.org/LeonOliveira/sketches/y0jsZREWt
+
+• [21.02.2022] Estudo de "Tap tempo" para cálculo de BPM do metrônomo: https://editor.p5js.org/LeonOliveira/sketches/D9YW_Ecng
+
+• [22.02.2022] Exemplo prático do "Tutorial Musica Movel" (versão 2): https://editor.p5js.org/LeonOliveira/sketches/RMLEP5aCH
 
