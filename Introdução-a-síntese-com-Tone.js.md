@@ -82,8 +82,136 @@ Usar `Tone.Synth()` requer apenas algumas linhas de código. Clique abaixo para 
 [Exemplo 1](https://editor.p5js.org/cristianofigo/sketches/szDJBuTpj)
 
 
+## Representando + Tocando uma Melodia
 
+Agora que podemos tocar notas musicais individuais, precisamos criar algum código para tocar uma série de notas – uma melodia.
+### ## Como é uma melodia?
 
+Uma melodia é uma série de notas. Que informação é necessária para descrever uma melodia? Como você representaria essa informação no código?
 
+O método `triggerAttackRelease()` nos permite especificar frequências usando notas musicais, agendar notas para iniciar um horário específico e durar uma duração específica. Podemos programar uma música assim:
 
+```   
+synth.triggerAttackRelease("G4", "8n", "+0:0:0");
+synth.triggerAttackRelease("F#4", "8n", "+0:0:1");
+synth.triggerAttackRelease("D#4", "8n", "+0:0:2");
+synth.triggerAttackRelease("A3", "8n", "+0:0:3");
+synth.triggerAttackRelease("G#3", "8n", "+0:0:4");
+synth.triggerAttackRelease("E4", "8n", "+0:0:5");
+synth.triggerAttackRelease("G#4", "8n", "+0:0:6");
+synth.triggerAttackRelease("C5", "8n", "+0:0:7");
+``` 
+
+Isso toca uma música, mas a música é fixa em comandos (hardcoded). Se vamos gerar uma melodia, será útil ter uma estrutura de dados para representá-la. Dessa forma, podemos construir e manipular a melodia como dados e tocá-la quando terminarmos. 
+
+### Nosso formato de melodia
+
+Primeiro vamos descobrir o que precisamos e o que não precisamos. Nossa melodia é uma lista de notas. Usaremos um sintetizador monofônico - não podemos tocar mais de uma nota por vez - então não precisamos de suporte para acordes. Cada nota precisa de um tom e cada nota precisa de uma duração.
+
+### Tom (pitch)
+
+Poderíamos representar nosso tom com a frequência bruta em [hertz](https://en.wikipedia.org/wiki/Heinrich_Hertz): e.g. `261,63`.
+
+Poderíamos usar a [notação científica de pitch](https://en.wikipedia.org/wiki/Scientific_pitch_notation): por exemplo, `C4`.
+
+Poderíamos usar o valor da nota [MIDI](https://en.wikipedia.org/wiki/MIDI): e.g. `60`.
+
+Hertz é um pouco complicado, a notação científica é boa para humanos, mas não para computadores (difícil de manipular com matemática), e as notas MIDI são boas para computadores, mas não para humanos.
+
+<table>
+<thead>
+<tr>
+<th>A1</th>
+<th>B♭</th>
+<th>B</th>
+<th>C2</th>
+<th>D♭</th>
+<th>D</th>
+<th>E♭</th>
+<th>E</th>
+<th>F</th>
+<th>G♭</th>
+<th>G</th>
+<th>A♭</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>33</td>
+<td>34</td>
+<td>35</td>
+<td>36</td>
+<td>37</td>
+<td>38</td>
+<td>39</td>
+<td>40</td>
+<td>41</td>
+<td>42</td>
+<td>43</td>
+<td>44</td>
+</tr>
+<tr>
+<td>55hz</td>
+<td>58.2</td>
+<td>61.7</td>
+<td>65.4</td>
+<td>69.3</td>
+<td>73.4</td>
+<td>77.7</td>
+<td>82.4</td>
+<td>87.3</td>
+<td>92.5</td>
+<td>98</td>
+<td>103.8</td>
+</tr>
+</tbody>
+</table>
+
+Tone.js aceita frequências e notação de afinação diretamente e fornece funções para trabalhar com MIDI.
+```
+synth.triggerAttackRelease(55, "8n");
+synth.triggerAttackRelease("A1", "8n");
+synth.triggerAttackRelease(Tone.Midi(33), "8n");
+```
+Tone.js também tem funções para manipular notas para que possam ser boas para humanos e ainda muito boas para computadores.
+
+`Tone.Frequency("A4").transpose(3); //"C5"`
+
+Com isso em mente, usaremos a notação científica de pitch em nosso formato de dados.
+
+### Duração
+
+Na notação musical, as durações das notas são geralmente fornecidos em relação ao tempo e compasso da peça: por exemplo. semínimas, meias notas. Tone.js tem uma notação abreviada para isso: 4n -> semínima, 2n -> meia nota. Usaremos essa notação também.
+
+### Notas
+
+As notas têm dois valores: Pitch e duração. Poderíamos usar um objeto {pitch: 60, length: .25} ou um array [60, .25] para representar nossa nota. O objeto é mais explícito, mas o array é mais compacto. Para uma demonstração curta como essa, acho que uma melodia ficará melhor com arrays: vamos usá-los.
+
+`Escolher representar o tom e a duração em um array `[60, .25]` não é semanticamente claro. O array implica que a ordem é importante e é uma boa prática para os elementos em um array terem o mesmo tipo. Um objeto é melhor para uma coleção não ordenada de valores com tipos diferentes. Com array o código que acessa o pitch não ficará claro: `note[0]`; `note [1]`;. Com um objeto ficaria muito mais claro: `note.pitch;` `note.length;` `
+
+### Pausas
+
+As pausas são intervalos entre as notas. Eles têm um comprimento, mas nenhum passo. Poderíamos ter um formato diferente para pausas, ou poderíamos usar notas, mas definir o tom para um valor especial. Para simplificar, vamos usar notas com um valor de afinação especial. Podemos usar 0 ou indefinido para representar uma pausa, mas esses não são semanticamente corretos. Como podemos misturar tipos em JavaScript, podemos usar uma string também: rest.
+
+Também poderíamos codificar a hora de início de cada nota e não incluir pausas em nossa melodia. Se fizéssemos isso, teríamos que ajustar o tempo de tudo quando adicionamos, removemos ou movemos notas.
+
+**Nosso formato**
+
+Aqui está como nossa melodia ficará.
+
+```
+// mary had a little lamb
+const melody = [
+  ["E4", "4n."],
+  ["D4", "8n"],
+  ["C4", "4n"],
+  ["D4", "4n"],
+
+  ["E4", "4n"],
+  ["E4", "4n"],
+  ["E4", "4n"],
+
+  ["rest", "1m"],
+];
+```
 
