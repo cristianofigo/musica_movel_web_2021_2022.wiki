@@ -39,6 +39,7 @@ Há muitas maneiras de sintetizar tons. Algumas das mais comuns são aditiva, su
 ###  Síntese Aditiva
 
  Combine sinais de onda senoidal simples para criar complexidade. A [teoria de Fourier](https://en.wikipedia.org/wiki/Fourier_series) nos mostra que qualquer forma de onda periódica pode ser gerada pela adição de ondas senoidais de várias frequências e amplitudes.
+Confira esse [tutorial interativo](https://www.jezzamon.com/fourier/index.html) sobre a teoria de Fourier.
 
 ![image](https://user-images.githubusercontent.com/50990/171277120-09ab90db-7f72-4ecc-a675-c5d774a77d01.png)
 
@@ -75,6 +76,7 @@ O [Arpegiador de Progressão de Acordes](https://codepen.io/jakealbaugh/full/qNr
 ## Sintetizadores Tone.js
 
 A biblioteca Tone.js oferece várias opções de sintetizador. O mais simples é `Tone.Synth()`. `Tone.Synth()` emparelha um oscilador que gera um tom e um envelope ADSR que controla seu volume. Embora este seja um sintetizador bastante simples, ele pode criar uma ampla gama de sons.
+
 ### Usando Tone.Synth()
 
 Usar `Tone.Synth()` requer apenas algumas linhas de código. Clique abaixo para reproduzir as notas.
@@ -85,7 +87,7 @@ Usar `Tone.Synth()` requer apenas algumas linhas de código. Clique abaixo para 
 ## Representando + Tocando uma Melodia
 
 Agora que podemos tocar notas musicais individuais, precisamos criar algum código para tocar uma série de notas – uma melodia.
-### ## Como é uma melodia?
+### Como é uma melodia?
 
 Uma melodia é uma série de notas. Que informação é necessária para descrever uma melodia? Como você representaria essa informação no código?
 
@@ -245,3 +247,6 @@ Uma melodia é uma série organizada de notas, mas como queremos que nossa melod
 *  Nossa melodia deve conter principalmente passos conjuntos (simples): ex. C a D, F a E
 *  Nossa melodia deve ter saltos disjuntos ocasionais (maiores): ex. C a E
 *  Nossa melodia terminará na tônica: C.
+
+[Exemplo 3](https://editor.p5js.org/cristianofigo/sketches/kUkqTyytZ)
+
