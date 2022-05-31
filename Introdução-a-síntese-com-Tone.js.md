@@ -214,4 +214,34 @@ const melody = [
   ["rest", "1m"],
 ];
 ```
+### Tocando nosso formato de melodia
 
+Os métodos `triggerAttackRelease() `do Tone.js aceitam quatro parâmetros: nota, duração, tempo (opcional) e velocidade (opcional). Este exemplo usa `triggertAttackRelease()` para tocar nossa melodia. Ele percorre as notas e as agenda, mantendo o controle do tempo acumulado em t.
+
+Este exemplo corta 0,1 segundo de cada nota para criar um leve efeito stacatto. Eu acho que isso soa um pouco melhor.
+
+[Exemplo 2](https://editor.p5js.org/cristianofigo/sketches/SGFZ2zm25)
+
+## Gerando uma melodia
+
+Agora temos um formato para representar uma melodia e uma função para tocá-la. Nosso desafio final é o código para gerar um. Ainda não podemos pular para a codificação: precisamos de um plano que possamos traduzir em código. Você não pode escrever código de computador sem primeiro decidir exatamente o que deseja que o computador faça. Você pode tentar, mas acabará tomando as decisões de qualquer maneira. Você apenas os fará à medida que avança, sem um plano.
+
+Uma abordagem que podemos considerar é escolher notas aleatórias e durações aleatórias e colocá-los em uma sequência. Mas isso seria como gerar imagens atribuindo cores aleatoriamente aos pixels: o resultado seria ruído – em mais de um sentido. Não queremos barulho, queremos fazer música.
+
+### Que tipo de melodia queremos?
+
+Uma melodia é uma série organizada de notas, mas como queremos que nossa melodia seja organizada? Que qualidades queremos garantir? Que qualidades queremos deixar ao acaso?
+
+### Nossas características-alvo
+
+*  Vamos usar a tecla C-Major.
+*  Vamos usar 4/4 do tempo.
+*  Usaremos apenas meias-notas e semínimas.
+*  Nenhuma nota será tocada na barra de compasso.
+*  Nossa melodia não terá descansos!
+*  Nossa melodia terá 4 compassos.
+*  Estas medidas terão uma estrutura A B A C.
+*  Nossa melodia começará em um lugar aleatório na escala e se moverá para cima e para baixo na escala em passos aleatórios.
+*  Nossa melodia deve conter principalmente passos conjuntos (simples): ex. C a D, F a E
+*  Nossa melodia deve ter saltos disjuntos ocasionais (maiores): ex. C a E
+*  Nossa melodia terminará na tônica: C.
