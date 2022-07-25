@@ -102,4 +102,10 @@ Criação de controle de volume de áudio com p5.touchGui
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/gRZMwXo_0)
 
-### 
+### Oficina Música Móvel dia 09/06/2022
+Exemplo criado de controlador de efeitos de áudio utilizando a P5.touchgui
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/6D_qYPzNd)
+
+Código criado durante a oficina:
+ [Ir para o código](https://editor.p5js.org/llelell/sketches/DAt_ax-Ao)
