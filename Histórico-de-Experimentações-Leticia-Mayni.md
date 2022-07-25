@@ -91,3 +91,15 @@ Executa um arquivo de áudio carregado com a Tone.ToneAudioBuffer e createObject
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/3icSjW6xQ)
 
+## Estudos com P5.touchgui
+### One Button Synth
+Utilização da biblioteca p5.TouchGui para tocar um som
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/MbZ1H8hQf)
+
+### p5.touchGui Volume
+Criação de controle de volume de áudio com p5.touchGui
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/gRZMwXo_0)
+
+### 
