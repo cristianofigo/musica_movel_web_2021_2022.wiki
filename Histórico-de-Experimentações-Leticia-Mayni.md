@@ -109,3 +109,27 @@ Exemplo criado de controlador de efeitos de áudio utilizando a P5.touchgui
 
 Código criado durante a oficina:
  [Ir para o código](https://editor.p5js.org/llelell/sketches/DAt_ax-Ao)
+
+### Schedule repeat Tone
+Animação criada utilizando o método Tone.js schedule repeat
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/6wol8uwKT1)
+
+## Estudos com Nexus UI
+### Primeiro teste com Nexus Ui com P5.js
+[Ir para o código](https://editor.p5js.org/llelell/sketches/L_icuee-6)
+
+### Tabs Template
+Construção de abas com html, css e javascript para gerenciar ordem de exibição das informações
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/fOIJCOGRD)
+
+### Tabs Structure P5, NexusUI and Tone.js
+Experimentação da construção de abas com objetos da Tone.js e P5.js
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/Qt3qldsrs)
+
+### Sequencer Simple Waveform
+Desenho de onda e sequenciador com Tone.js e Nexus UI
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/AZekKla_4)
