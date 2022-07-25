@@ -1,4 +1,4 @@
-### - BassSynth Tone.js:
+### BassSynth Tone.js:
 Cria um callback em loop em um determinado intervalo de tempo
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/ET_vRsKY2)
@@ -22,3 +22,13 @@ Estudo com criações de arrays e arquivos JSON
 Animação e sonorização de bolinhas com P5.js e Tone.js
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/LnHX3WHXO)
+
+### RoundSlider ui
+Utilização da biblioteca jquery roundSlider para criação de sliders personalizados
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/5zkn5YFj0)
+
+### Tone + roundSliders
+Utilização da biblioteca jquery roundSlider para criação de slideres e controle de efeitos de audio com Tone.js
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/JA6hjEN8q8)
