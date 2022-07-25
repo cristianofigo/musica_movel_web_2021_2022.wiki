@@ -55,7 +55,7 @@ Slider que amplia a largura da forma da onda
 
 ## Processo: Executar audio carregado com Tone.js
 ### Play uploaded audio files Tone
-_Não Funciona_
+_[Não Funciona]_
 Primeira tentativa de código para executar áudios carregados com Tone.js
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/dDrD4Q0EE)
@@ -64,3 +64,30 @@ Primeira tentativa de código para executar áudios carregados com Tone.js
 Carrega um arquivo de áudio e desenha a forma da onda
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/bQvvRStc-)
+
+### Multiple loaded audio files
+_[Não Funciona]_
+Tentativa de código que carrega múltiplos arquivos de áudio e executa
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/aCbrrBk4Kh)
+
+### Tone audio Channels
+Utilização da função Tone.Channel para execução de múltiplos arquivos de áudio em canais de áudio distintos, controle de volume e ação mute. Além de customização de interface, botões e sliders construídos com html e css.
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/W06zf8QbQ)
+
+### New Tone Channel
+Adicionar (e remover) canais de áudio
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/QEQUz0Jex)
+
+### Play Loaded File with Tone Channel
+Executa um arquivo de áudio carregado com a função Tone.Channel
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/P3d-n4grK)
+
+### Play loaded audio file Tone.ToneAudioBuffer
+Executa um arquivo de áudio carregado com a Tone.ToneAudioBuffer e createObjectURL
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/3icSjW6xQ)
+
