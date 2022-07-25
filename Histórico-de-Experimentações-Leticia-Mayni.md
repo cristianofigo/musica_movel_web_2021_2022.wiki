@@ -32,3 +32,35 @@ Utilização da biblioteca jquery roundSlider para criação de sliders personal
 Utilização da biblioteca jquery roundSlider para criação de slideres e controle de efeitos de audio com Tone.js
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/JA6hjEN8q8)
+
+### Tabs
+Estudo de criação de interface com abas utilizando html e css
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/nat0gnfwB)
+
+### Responsive Canvas
+Construção de um canvas responsivo 
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/pFl1MOO1S)
+
+### Waveform drawBuffer
+Estudo do desenho da forma de onda com buffer da Web Audio API
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/R-gQMOftb)
+
+### Waveform Slider Width
+Slider que amplia a largura da forma da onda
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/eAem8YITp)
+
+## Processo: Executar audio carregado com Tone.js
+### Play uploaded audio files Tone
+_Não Funciona_
+Primeira tentativa de código para executar áudios carregados com Tone.js
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/dDrD4Q0EE)
+
+### Play loaded audio and drawBuffer
+Carrega um arquivo de áudio e desenha a forma da onda
+
+[Ir para o código](https://editor.p5js.org/llelell/sketches/bQvvRStc-)
