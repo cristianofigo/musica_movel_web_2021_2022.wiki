@@ -1,3 +1,7 @@
+
+***
+
+
 ### BassSynth Tone.js:
 Cria um callback em loop em um determinado intervalo de tempo
 
@@ -53,6 +57,10 @@ Slider que amplia a largura da forma da onda
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/eAem8YITp)
 
+
+***
+
+
 ## Processo: Executar audio carregado com Tone.js
 ### Play uploaded audio files Tone
 _[Não Funciona]_
@@ -91,6 +99,10 @@ Executa um arquivo de áudio carregado com a Tone.ToneAudioBuffer e createObject
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/3icSjW6xQ)
 
+
+***
+
+
 ## Estudos com P5.touchgui
 ### One Button Synth
 Utilização da biblioteca p5.TouchGui para tocar um som
@@ -114,6 +126,10 @@ Código criado durante a oficina:
 Animação criada utilizando o método Tone.js schedule repeat
 
 [Ir para o código](https://editor.p5js.org/llelell/sketches/6wol8uwKT1)
+
+
+***
+
 
 ## Estudos com Nexus UI
 ### Primeiro teste com Nexus Ui com P5.js
