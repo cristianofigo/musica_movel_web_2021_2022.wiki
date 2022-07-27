@@ -41,6 +41,9 @@ Implementar nesse o createGraphics()
 
 ## Desenhando uma forma de onda simples
 
-
+Nesse primeiro exemplo vamos desenvolver uma visualização simples da forma de onda do sample como
+mostra a figura abaixo:
 
 <img src="https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png" width="600">
+
+Link para esse exemplo: https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
