@@ -2,6 +2,9 @@ A visualização da forma de onda de um sample é um dado muito importante para 
 
 Existem muitas maneiras de desenhar as formas de ondas, vamos explorar nesse tutorial como carregar um sample usando a biblioteca Tone.js, acessar seu array interno de dados e usar esses números para desenhar a forma de onda.
 
+O tutorial abaixo presume que você já tenha compreendido como usar o editor online do p5.js (ou qualquer outro editor para escrever
+código p5.js) e carregar a biblioteca Tone.js (para isso confira o tutorial em: )
+
 ***
 
 ## Desenhando uma forma de onda simples
@@ -27,8 +30,26 @@ function preload(){
   }
 
 ```
+Ao invés de usar um caminho (path) ou pasta dentro do projeto, podemos direcionar
+o sample para algum link público como por exemplo:
 
-2) O segundo passo é criar o canvas e uma cor de fundo com a função "setup".
+https://ia800602.us.archive.org/30/items/ThomasParkTapeLoops/11a.ogg
+
+(Sample dessa coleção : https://archive.org/download/ThomasParkTapeLoops).
+
+Dessa maneira ficará:
+
+``` javascript
+let musica;
+
+function preload(){
+  musica = new Tone.Player("https://ia800602.us.archive.org/30/items/ThomasParkTapeLoops/11a.ogg").toDestination();
+  }
+
+```
+
+
+2) O segundo passo é criar o canvas e uma cor de fundo com "background" dentro da função "setup".
 
 ``` javascript
 function setup() {
@@ -36,7 +57,29 @@ function setup() {
   background(220);
  }
 ```
+Depois de adicionar a função "setup" você pode acessar alguns métodos do objeto Tone.Player através
+do console do editor online ou do console do "Developer tools" do browser.
+Vá até o console e digite alguns comandos abaixo (digite um por um e escute os resultados).
 
+``` javascript
+musica.start();
+``` 
+``` javascript
+musica.stop();
+```
+``` javascript
+musica.reverse = true;
+```
+``` javascript
+musica.reverse = false;
+```
+Algumas informações sobre o sample podem ser acessadas digitando no console:
+
+``` javascript
+musica.buffer;
+```
+
+3) Desenhar a forma de onda 
 
 
 ***
