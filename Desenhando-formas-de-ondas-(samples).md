@@ -43,4 +43,4 @@ Implementar nesse o createGraphics()
 
 
 
-<img src="https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png" width="248">
+<img src="https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png" width="400">
