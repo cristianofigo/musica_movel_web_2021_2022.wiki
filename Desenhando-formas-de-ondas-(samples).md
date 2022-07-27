@@ -98,8 +98,51 @@ Ou quantos canais de áudio tem nesse arquivo:
 ``` javascript
 musica.buffer.numberOfChannels;
 ```
+Para acessar a lista completa de métodos do "ToneAudioBuffer" que é a classe "core" do objeto Tone.Player acesse:
+
+https://tonejs.github.io/docs/14.7.77/ToneAudioBuffer
 
 3) Desenhar a forma de onda 
+
+Dentro da função "draw" vamos chamar a função "drawBuffer" para desenhar a forma de onda.
+
+``` javascript
+function draw() {
+  drawBuffer(musica, 200, 100, 10, 20);
+}
+```
+Por enquanto essa solução redesenha continuamente a forma de onda dentro da atualização da função "draw".
+Depois veremos como desenhar a forma de onda em um buffer de imagem e redesenhar apenas quando o sample for
+alterado.
+
+4) Criando a função "drawBuffer"
+
+
+Dessa maneira a função completa ficará assim:
+
+``` javascript
+function drawBuffer( sample, width, height, offx, offy) {
+  let millisecond = millis();
+  if (millisecond > 200){
+   let data = sample.buffer.getChannelData( 0 );    
+    let step = Math.ceil( data.length / width );
+    let amp = height / 2;
+    for(let i=0; i < width; i++){
+        let min = 1.0;
+        let max = -1.0;
+        for (let j=0; j<step; j++) {
+            let datum = data[(i*step)+j]; 
+            if (datum < min)
+                min = datum;
+            if (datum > max)
+                max = datum;
+        }
+        rect(i + offx,(1+min)*amp + offy,1,Math.max(1,(max-min)*amp));
+    }
+}
+}
+
+```
 
 
 ***
