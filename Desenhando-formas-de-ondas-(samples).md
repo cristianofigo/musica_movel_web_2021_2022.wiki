@@ -2,7 +2,22 @@ A visualização da forma de onda de um sample é um dado muito importante para 
 
 Existem muitas maneiras de desenhar as formas de ondas, vamos explorar nesse tutorial como carregar um sample usando a biblioteca Tone.js, acessar seu array interno de dados e usar esses números para desenhar a forma de onda.
 
-Exemplos para comentar:
+***
+
+## Desenhando uma forma de onda simples
+
+Nesse primeiro exemplo vamos desenvolver uma visualização simples da forma de onda do sample como
+mostra a figura abaixo:
+
+<img src="https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png" width="600">
+
+Link para esse exemplo: https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
+
+
+***
+
+
+### Referências para comentar:
 
 1) https://editor.p5js.org/cristianofigo/sketches/SFXISdLlk
 
@@ -37,13 +52,3 @@ Implementar nesse o createGraphics()
 
 
 
-***
-
-## Desenhando uma forma de onda simples
-
-Nesse primeiro exemplo vamos desenvolver uma visualização simples da forma de onda do sample como
-mostra a figura abaixo:
-
-<img src="https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png" width="600">
-
-Link para esse exemplo: https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
