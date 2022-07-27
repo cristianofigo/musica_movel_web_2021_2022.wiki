@@ -1,4 +1,4 @@
-A visualização da forma de onda de um sample é um dado muito importante para o músico que está manipulando esse sample durante um gesto sonoro.
+A visualização da forma de onda de um sample é um dado muito importante para a performance onde se manipula esse sample durante um gesto sonoro.
 
 Existem muitas maneiras de desenhar as formas de ondas, vamos explorar nesse tutorial como carregar um sample usando a biblioteca Tone.js, acessar seu array interno de dados e usar esses números para desenhar a forma de onda.
 
@@ -15,7 +15,9 @@ Link para esse exemplo: https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
 
 Entendendo o código:
 
-1) O primeiro passo é carregar o sample com uma variável. No caso aqui a variável se chama "musica".
+1) O primeiro passo é carregar o sample com uma variável. No caso aqui a variável se chama "musica" e 
+faz o carregamento do sample dentro da função "preload" o que garante que a página irá carregar o sample
+antes de desenhar ou apresentar as funções para o ususário.
 
 ``` javascript
 let musica;
@@ -25,6 +27,16 @@ function preload(){
   }
 
 ```
+
+2) O segundo passo é criar o canvas e uma cor de fundo com a função "setup".
+
+``` javascript
+function setup() {
+  createCanvas(220, 150);
+  background(220);
+ }
+```
+
 
 
 ***
