@@ -78,6 +78,26 @@ Algumas informações sobre o sample podem ser acessadas digitando no console:
 ``` javascript
 musica.buffer;
 ```
+Podemos acessar a quantidade de samples nesse arquivo:
+
+``` javascript
+musica.buffer.length;
+```
+Ou a duração em segundos:
+
+``` javascript
+musica.buffer.duration;
+```
+A sample rate que esse arquivo foi criado:
+
+``` javascript
+musica.buffer.sampleRate;
+```
+Ou quantos canais de áudio tem nesse arquivo:
+
+``` javascript
+musica.buffer.numberOfChannels;
+```
 
 3) Desenhar a forma de onda 
 
