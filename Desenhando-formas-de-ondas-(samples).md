@@ -24,8 +24,9 @@ e desenhar com um função em um loop for
 Exemplo mais complexo com mudança de samples e sincronização com 
 a sample rate.
 
-`var AudioContext = window.AudioContext || window.webkitAudioContext;
+``` javascript
+var AudioContext = window.AudioContext || window.webkitAudioContext;
 var audioCtx = new AudioContext();
 let sr = audioCtx.sampleRate;
 console.log(sr);`
-
+```
