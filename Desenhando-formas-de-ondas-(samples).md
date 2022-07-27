@@ -13,6 +13,19 @@ mostra a figura abaixo:
 
 Link para esse exemplo: https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
 
+Entendendo o código:
+
+1) O primeiro passo é carregar o sample com uma variável. No caso aqui a variável se chama "musica".
+
+``` javascript
+let musica;
+
+function preload(){
+  musica = new Tone.Player("faixa8pa.wav").toDestination();
+  }
+
+```
+
 
 ***
 
