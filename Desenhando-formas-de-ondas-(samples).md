@@ -10,5 +10,22 @@ Esse exemplo usa a p5.sound mas mostra uma maneira eficiente de
 desenhar a forma de onda usando a função createGraphics()
 
 
-2)
+2) https://github.com/cwilso/Audio-Buffer-Draw/blob/master/js/audiodisplay.js
+
+Esse exemplo usa a webaudioAPI pura para desenhar em um canvas HTML
+
+3) https://editor.p5js.org/cristianofigo/sketches/LsNvsM5RD
+
+Exemplo básico demonstrando como acessar o array de samples
+e desenhar com um função em um loop for
+
+4) https://editor.p5js.org/cristianofigo/sketches/fo01xcJzf
+
+Exemplo mais complexo com mudança de samples e sincronização com 
+a sample rate.
+
+`var AudioContext = window.AudioContext || window.webkitAudioContext;
+var audioCtx = new AudioContext();
+let sr = audioCtx.sampleRate;
+console.log(sr);`
 
