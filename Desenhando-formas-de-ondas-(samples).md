@@ -34,3 +34,11 @@ console.log(sr);`
 5) https://editor.p5js.org/cristianofigo/sketches/Ngzul678b
 
 Implementar nesse o createGraphics()
+
+
+
+***
+
+## Desenhando uma forma de onda simples
+
+![image](https://user-images.githubusercontent.com/50990/181266489-c22c34dd-5527-42df-8a54-b0357b64a1fc.png)
