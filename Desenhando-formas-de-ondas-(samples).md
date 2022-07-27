@@ -30,3 +30,7 @@ var audioCtx = new AudioContext();
 let sr = audioCtx.sampleRate;
 console.log(sr);`
 ```
+
+5) https://editor.p5js.org/cristianofigo/sketches/Ngzul678b
+
+Implementar nesse o createGraphics()
