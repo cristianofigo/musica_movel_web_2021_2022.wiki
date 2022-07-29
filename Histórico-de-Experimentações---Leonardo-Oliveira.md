@@ -48,5 +48,7 @@
 
 • Estudo de Slides: Volume, autopan e pan: https://editor.p5js.org/LeonOliveira/sketches/WmTBVmKqv
 
-• Protótipo simples proposto na oficina "Musica Móvel" conduzido pelo orientando: https://editor.p5js.org/LeonOliveira/sketches/6jgcOoWmc
+• Objetivo proposto para a oficina "Musica Móvel" a ser conduzido pelo orientando: https://editor.p5js.org/LeonOliveira/sketches/Dh-yM-ndp
+
+• Protótipo simples feito na oficina "Musica Móvel" conduzido pelo orientando: https://editor.p5js.org/LeonOliveira/sketches/6jgcOoWmc
 
