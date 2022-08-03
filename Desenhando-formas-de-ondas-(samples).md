@@ -73,6 +73,10 @@ musica.reverse = true;
 ``` javascript
 musica.reverse = false;
 ```
+Esses comandos acima são métodos da classe Tone.Player como podem ser vistos em: 
+
+https://tonejs.github.io/docs/14.7.77/Player.html
+
 Algumas informações sobre o sample podem ser acessadas digitando no console:
 
 ``` javascript
