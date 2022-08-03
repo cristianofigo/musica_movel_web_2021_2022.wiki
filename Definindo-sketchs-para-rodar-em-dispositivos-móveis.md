@@ -7,3 +7,11 @@ function touchMoved() {
   return false;
 }
 ```
+
+Para usar a largura e altura da tela do dispositivo deve-se definir o canvas com as variáveis de sistema como por exemplo:
+
+``` javascript
+function setup() {
+createCanvas(windowWidth, windowHeight);
+}
+```
