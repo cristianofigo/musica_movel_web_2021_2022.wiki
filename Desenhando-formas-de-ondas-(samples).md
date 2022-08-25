@@ -147,6 +147,10 @@ function drawBuffer( sample, width, height, offx, offy) {
 }
 
 ```
+5) Colocando a forma de onda em um buffer com createGraphics():
+
+Link do exemplo: https://editor.p5js.org/cristianofigo/sketches/Q0wRBo5CM
+
 
 
 ***
