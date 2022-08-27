@@ -39,3 +39,7 @@ Como cada bloco possui seus distintos elementos, podemos agrupar seus elementos 
     <div class="barra-lateral-abas"></div>
   </div>
 </body>
+
+```
+
+Utilizaremos a `<div class="barra-lateral-abas"></div>` para construção da barra de navegação da nossa página.
