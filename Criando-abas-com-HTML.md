@@ -16,6 +16,7 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
 </html>
        
 ```
+> A tag `<meta charset="UTF-8" />` serve para comunicar o formato de codificação de caracteres para o navegador
 
 ### 2. Iniciando a criação das abas
 
