@@ -19,7 +19,7 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
 
 ### 2. Iniciando a criação das abas
 
-* Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para agrupar todos os elementos que farão parte da estrutura em abas. Para essa div, definimos um nome de classe. O class é um atributo global que facilita o acesso dos elementos através do CSS ou Javascript. Sendo um atributo, o class é definido dentro da tag da seguinte forma:
+Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para agrupar todos os elementos que farão parte da estrutura em abas. Para essa div, definimos um nome de classe. O class é um atributo global que facilita o acesso dos elementos através do CSS ou Javascript. Sendo um atributo, o class é definido dentro da tag da seguinte forma:
 
 ``` html
 <body>
@@ -28,3 +28,5 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
 
 ```
 
+A nossa div, que chamamos de "abas", vai agrupar mais duas divs
+![image](https://user-images.githubusercontent.com/51384440/187049343-86118f11-5b7f-48c4-b629-eca67cee265f.png)
