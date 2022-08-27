@@ -31,3 +31,11 @@ Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para a
 Observando o exemplo, percebe-se que a estrutura é dividida em dois grandes blocos. Existe uma barra lateral (em amarelo) que permite selecionarmos uma aba específica. E a direita temos a exibição do conteúdo da aba selecionada (em roxo). 
 ![image](https://user-images.githubusercontent.com/51384440/187049343-86118f11-5b7f-48c4-b629-eca67cee265f.png)
 
+Como cada bloco possui seus distintos elementos, podemos agrupar seus elementos também em divs distintas. Sendo assim, a nossa div anterior "abas" passa a ser uma "div mãe", que irá alocar outras divs, ou seja, grupos de elementos parte da construção das estrutura em abas. Vejamos no código abaixo:
+
+``` html
+<body>
+  <div class="abas">
+    <div class="barra-lateral-abas"></div>
+  </div>
+</body>
