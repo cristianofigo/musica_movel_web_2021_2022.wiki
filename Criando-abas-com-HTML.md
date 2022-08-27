@@ -2,6 +2,8 @@ Exemplo por Leticia Mayni: https://editor.p5js.org/llelell/sketches/Qt3qldsrs
 
 ### 1. Estruturando o HTML
 
+Essa é a estrutura básica do documento HTML, contendo a definição do documento `<!DOCTYPE html>`
+
 ``` html
 <!DOCTYPE html>
 <html>
