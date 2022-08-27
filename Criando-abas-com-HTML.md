@@ -16,8 +16,9 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
 </html>
        
 ```
-> A tag `<meta charset="UTF-8" />` serve para comunicar o formato de codificação de caracteres para o navegador
-> A tag `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">` auxilia no modo de exibição da página em diferentes proporções de tela
+      > A tag `<meta charset="UTF-8" />` serve para comunicar o formato de codificação de caracteres para o navegador.
+
+      > A tag `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">` auxilia no modo de exibição da página em diferentes proporções de tela
  
 ### 2. Iniciando a criação das abas
 
