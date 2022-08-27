@@ -17,7 +17,8 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
        
 ```
 > A tag `<meta charset="UTF-8" />` serve para comunicar o formato de codificação de caracteres para o navegador
-
+> A tag `<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">` auxilia no modo de exibição da página em diferentes proporções de tela
+ 
 ### 2. Iniciando a criação das abas
 
 Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para agrupar todos os elementos que farão parte da estrutura em abas. Para essa div, definimos um nome de classe. O class é um atributo global que facilita o acesso dos elementos através do CSS ou Javascript. Sendo um atributo, o class é definido dentro da tag da seguinte forma:
