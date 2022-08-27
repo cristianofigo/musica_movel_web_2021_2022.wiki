@@ -1,6 +1,8 @@
 Exemplo por Leticia Mayni: https://editor.p5js.org/llelell/sketches/Qt3qldsrs
 
-1. Criando abas com HTML
+1. Estruturando o HTML
+
+
 
 ``` html
 <h3>Tabs Template</h3>
