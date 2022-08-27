@@ -2,7 +2,7 @@ Exemplo por Leticia Mayni: https://editor.p5js.org/llelell/sketches/Qt3qldsrs
 
 ### 1. Estruturando o HTML
 
-Começamos pela estrutura básica do documento HTML, que contém a definição do documento em `<!DOCTYPE html>`, a tag `<head></head>`, cabeçalho do nosso documento e em seguida a tag `<body></body>`, representando o corpo do documento. Dessa forma, o arquivo ficará dessa maneira:
+Começamos pela estrutura básica do documento HTML, que contém a definição do documento em `<!DOCTYPE html>`, a tag `<head></head>`, cabeçalho do nosso documento e em seguida a tag `<body></body>`, representando o corpo do documento. Dessa forma, o arquivo ficará estruturado dessa maneira:
 
 ``` html
 <!DOCTYPE html>
@@ -15,4 +15,15 @@ Começamos pela estrutura básica do documento HTML, que contém a definição d
   <body></body>
 </html>
        
+```
+
+### 2. Iniciando a criação das abas
+
+Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para agrupar todos os elementos que farão parte da estrutura em abas. Para essa div, definimos um nome de classe. O class é um atributo global que facilita o acesso dos elementos através do CSS ou javascript. Sendo um atributo, o class é definido dentro da tag da seguinte forma:
+
+``` html
+<body>
+  <div class="abas"></div>
+</body>
+
 ```
