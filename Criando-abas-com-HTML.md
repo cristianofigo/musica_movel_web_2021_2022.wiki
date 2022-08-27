@@ -28,5 +28,6 @@ Dentro do corpo do documento `<body></body>`, definimos uma `<div></div>` para a
 
 ```
 
-A nossa div, que chamamos de "abas", vai agrupar mais duas divs
+Observando o exemplo, percebe-se que a estrutura é dividida em dois grandes blocos. Existe uma barra lateral (em amarelo) que permite selecionarmos uma aba específica. E a direita temos a exibição do conteúdo da aba selecionada (em roxo). 
 ![image](https://user-images.githubusercontent.com/51384440/187049343-86118f11-5b7f-48c4-b629-eca67cee265f.png)
+
