@@ -67,11 +67,12 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
 <body>
   <div class="abas">
     <div class="barra-navegacao-abas">
-      <button >Aba #1</button>
-      <button>Aba #2</button>
-      <button>Aba #3</button>
+      <button class="botao-aba" data-para-aba="1">Aba #1</button>
+      <button class="botao-aba" data-para-aba="2">Aba #2</button>
+      <button class="botao-aba" data-para-aba="3">Aba #3</button>
     </div>
   </div>
 </body>
+
 
 ```
