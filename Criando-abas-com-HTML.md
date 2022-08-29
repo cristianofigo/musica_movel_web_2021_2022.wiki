@@ -39,10 +39,23 @@ Como cada bloco possui seus distintos elementos, podemos agrupar seus elementos 
 ``` html
 <body>
   <div class="abas">
-    <div class="barra-lateral-abas"></div>
+    <div class="barra-navegacao-abas"></div>
   </div>
 </body>
 
 ```
 
-Utilizaremos a `<div class="barra-lateral-abas"></div>` para construção da barra de navegação da nossa página.
+Utilizaremos a `<div class="barra-navegacao-abas"></div>` para construção da barra de navegação da nossa página. Para compor a nossa barra de navegação, criaremos botões para que possamos interagir com o conteúdo. Definimos a tag `<button></button>` dentro da div da barra de navegação, para que os botões fiquem agrupados corretamente.
+
+``` html
+<body>
+  <div class="abas">
+    <div class="barra-navegacao-abas">
+      <button>Aba #1</button>
+      <button>Aba #2</button>
+      <button>Aba #3</button>
+    </div>
+  </div>
+</body>
+
+```
