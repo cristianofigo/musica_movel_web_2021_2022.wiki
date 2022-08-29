@@ -76,7 +76,7 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
 
 ```
 
-Qualquer atributo que inicie com `data-` é um atributo data. Até esse ponto essa é a prévia do nosso modelo:
+Qualquer atributo que inicie com `data-` é um atributo data. Essa é a prévia do nosso modelo:
 ![image](https://user-images.githubusercontent.com/51384440/187306883-6d8a8422-5d0b-4ce0-940d-ae43b7c7134e.png)
 
 
