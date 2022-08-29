@@ -74,5 +74,6 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
   </div>
 </body>
 
-
 ```
+
+Qualquer atributo que inicie com `data-` é um atributo data.
