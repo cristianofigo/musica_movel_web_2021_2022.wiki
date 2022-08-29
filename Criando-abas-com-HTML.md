@@ -59,4 +59,4 @@ Utilizaremos a `<div class="barra-navegacao-abas"></div>` para construção da b
 </body>
 
 ```
-
+Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser exibido. De modo bem simples, o botão #1 exibirá o conteúdo #1, o botão #2 exibirá o conteúdo #2 e sucessivamente. Para isso utilizaremos uma funcionalidade bastante interessante do HTML5, o **atributo data**. Os atributos globais data nos permitem armazenar informações extras nas nossas tags html que podem ser acessadas facilmente através do CSS e do JavaScript.
