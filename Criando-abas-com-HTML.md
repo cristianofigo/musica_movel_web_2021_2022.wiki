@@ -86,13 +86,13 @@ A próxima parte da estruturação do html é justamente a construção do bloco
       <button class="aba-botao" data-para-aba="1">Aba #1</button>
       <button class="aba-botao" data-para-aba="2">Aba #2</button>
     </div>
-    <div class="abas-conteudo"></div>
+    <div class="aba-conteudo"></div>
   </div>
 </body>
 
 ```
 
-Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo específico que será associado a uma das abas previamente criadas. Como exemplo de conteúdo, podemos começar colocando um pequeno bloco de texto dentro da div com a tag `<p></p>` de parágrafo:
+Ou seja, cada `<div class="aba-conteudo"></div>` criada vai conter um conteúdo específico que será associado a uma das abas previamente criadas. Como exemplo de conteúdo, podemos começar colocando um pequeno bloco de texto dentro da div com a tag `<p></p>` de parágrafo:
 
 ``` html
 <body>
@@ -101,7 +101,7 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
       <button class="aba-botao" data-para-aba="1">Aba #1</button>
       <button class="aba-botao" data-para-aba="2">Aba #2</button>
     </div>
-    <div class="abas-conteudo">
+    <div class="aba-conteudo">
       <p>É doce morrer no mar
          Nas ondas verdes do mar
          É doce morrer no mar
@@ -111,7 +111,7 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
 </body>
 ```
 
-Até o atual ponto, a `<div class="abas-conteudo">` exibe o bloco de texto, porém o seu conteúdo não está associado a nenhuma das abas anteriores. Utilizamos também o atributo data para fazer essa associação. Para criar um outro bloco de texto basta definir uma nova div com o mesmo nome de classe: `<div class="abas-conteudo">`. Logo após, podemos adicionar um novo atributo data:
+Até o atual ponto, a `<div class="aba-conteudo">` exibe o bloco de texto, porém o seu conteúdo não está associado a nenhuma das abas anteriores. Utilizamos também o atributo data para fazer essa associação. Para criar um outro bloco de texto basta definir uma nova div com o mesmo nome de classe: `<div class="aba-conteudo">`. Logo após, podemos adicionar um novo atributo data:
 
 ``` html
 <!DOCTYPE html>
@@ -123,18 +123,17 @@ Até o atual ponto, a `<div class="abas-conteudo">` exibe o bloco de texto, por�
   <body>
     <div class="abas">
       <div class="abas-barra-navegacao">
-        <button class="botao-aba" data-para-aba="1">Aba #1</button>
-        <button class="botao-aba" data-para-aba="2">Aba #2</button>
-        <button class="botao-aba" data-para-aba="3">Aba #3</button>
+        <button class="aba-botao" data-para-aba="1">Aba #1</button>
+        <button class="aba-botao" data-para-aba="2">Aba #2</button>
       </div>
       
-        <div class="abas-conteudo" data-aba="1">
+        <div class="aba-conteudo" data-aba="1">
           <p>A noite que ele não veio foi
            Foi de tristeza pra mim
            Saveiro voltou sozinho
            Triste noite foi pra mim</p>
         </div>
-        <div class="abas-conteudo" data-aba="2">
+        <div class="aba-conteudo" data-aba="2">
           <p>É doce morrer no mar
            Nas ondas verdes do mar
            É doce morrer no mar
