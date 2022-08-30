@@ -39,18 +39,18 @@ Como cada bloco possui seus distintos elementos, podemos agrupar seus elementos 
 ``` html
 <body>
   <div class="abas">
-    <div class="barra-navegacao-abas"></div>
+    <div class="abas-barra-navegacao"></div>
   </div>
 </body>
 
 ```
 
-Utilizaremos a `<div class="barra-navegacao-abas"></div>` para construção da barra de navegação da nossa página. Para compor a nossa barra de navegação, criaremos botões para que possamos interagir com o conteúdo. Definimos a tag `<button></button>` dentro da div da barra de navegação, para que os botões fiquem agrupados corretamente.
+Utilizaremos a `<div class="abas-barra-navegacao"></div>` para construção da barra de navegação da nossa página. Para compor a nossa barra de navegação, criaremos botões para que possamos interagir com o conteúdo. Definimos a tag `<button></button>` dentro da div da barra de navegação, para que os botões fiquem agrupados corretamente.
 
 ``` html
 <body>
   <div class="abas">
-    <div class="barra-navegacao-abas">
+    <div class="abas-barra-navegacao">
       <button class="botao-aba">Aba #1</button>
       <button class="botao-aba">Aba #2</button>
       <button class="botao-aba">Aba #3</button>
@@ -66,7 +66,7 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
 ``` html
 <body>
   <div class="abas">
-    <div class="barra-navegacao-abas">
+    <div class="abas-barra-navegacao">
       <button class="botao-aba" data-para-aba="1">Aba #1</button>
       <button class="botao-aba" data-para-aba="2">Aba #2</button>
       <button class="botao-aba" data-para-aba="3">Aba #3</button>
@@ -88,7 +88,7 @@ A próxima parte da estruturação do html é justamente a construção do bloco
 ``` html
 <body>
   <div class="abas">
-    <div class="barra-navegacao-abas">
+    <div class="abas-barra-navegacao">
       <button class="botao-aba" data-para-aba="1">Aba #1</button>
       <button class="botao-aba" data-para-aba="2">Aba #2</button>
       <button class="botao-aba" data-para-aba="3">Aba #3</button>
