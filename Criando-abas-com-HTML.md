@@ -79,10 +79,6 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
 Qualquer atributo que inicie com `data-` é um atributo data.
 > Nota: leia mais sobre o atributo data em: [Utilizando data attributes - mnd web docs](https://developer.mozilla.org/pt-BR/docs/Learn/HTML/Howto/Use_data_attributes)
 
-Essa é a prévia do nosso modelo até então:
-
-![image](https://user-images.githubusercontent.com/51384440/187306883-6d8a8422-5d0b-4ce0-940d-ae43b7c7134e.png)
-
 A próxima parte da estruturação do html é justamente a construção do bloco de exibição de conteúdos das abas. Seguindo o mesmo princípio da criação de uma div para alocar os elementos da barra de navegação, criaremos uma nova div para alocar os conteúdos de cada aba individualmente. Vejamos abaixo:
 
 ``` html
