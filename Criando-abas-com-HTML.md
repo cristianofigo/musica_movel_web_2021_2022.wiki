@@ -147,3 +147,5 @@ Até o atual ponto, a `<div class="abas-conteudo">` exibe o bloco de texto, por�
 ```
 
 O atributo presente na aba e no conteúdo serão mapeados através dos seus correspondentes valores. Com isso, terminamos o trabalho dentro do arquivo HTML. Note que mesmo após termos definidos os atributos com os valores correspondendo, os botões ainda não possuem funcionalidade e os conteúdos estão sendo exibidos de forma simultânea. Acontece que o HTML somente é responsável pela estrutura descritiva da página Web. Para modificar as regras de exibição dos conteúdos, estilos e atribuir funcionalidades dinâmicas, precisamos resolver o CSS e o Javascript do nosso modelo.
+
+### 3. Editando o CSS
