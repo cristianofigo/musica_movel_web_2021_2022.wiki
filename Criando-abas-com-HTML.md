@@ -51,9 +51,8 @@ Utilizaremos a `<div class="abas-barra-navegacao"></div>` para construção da b
 <body>
   <div class="abas">
     <div class="abas-barra-navegacao">
-      <button class="botao-aba">Aba #1</button>
-      <button class="botao-aba">Aba #2</button>
-      <button class="botao-aba">Aba #3</button>
+      <button class="aba-botao">Aba #1</button>
+      <button class="aba-botao">Aba #2</button>
     </div>
   </div>
 </body>
@@ -67,9 +66,8 @@ Para cada um desses botões precisamos dizer qual painel de conteúdo irá ser e
 <body>
   <div class="abas">
     <div class="abas-barra-navegacao">
-      <button class="botao-aba" data-para-aba="1">Aba #1</button>
-      <button class="botao-aba" data-para-aba="2">Aba #2</button>
-      <button class="botao-aba" data-para-aba="3">Aba #3</button>
+      <button class="aba-botao" data-para-aba="1">Aba #1</button>
+      <button class="aba-botao" data-para-aba="2">Aba #2</button>
     </div>
   </div>
 </body>
@@ -85,9 +83,8 @@ A próxima parte da estruturação do html é justamente a construção do bloco
 <body>
   <div class="abas">
     <div class="abas-barra-navegacao">
-      <button class="botao-aba" data-para-aba="1">Aba #1</button>
-      <button class="botao-aba" data-para-aba="2">Aba #2</button>
-      <button class="botao-aba" data-para-aba="3">Aba #3</button>
+      <button class="aba-botao" data-para-aba="1">Aba #1</button>
+      <button class="aba-botao" data-para-aba="2">Aba #2</button>
     </div>
     <div class="abas-conteudo"></div>
   </div>
@@ -101,9 +98,8 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
 <body>
   <div class="abas">
     <div class="abas-barra-navegacao">
-      <button class="botao-aba" data-para-aba="1">Aba #1</button>
-      <button class="botao-aba" data-para-aba="2">Aba #2</button>
-      <button class="botao-aba" data-para-aba="3">Aba #3</button>
+      <button class="aba-botao" data-para-aba="1">Aba #1</button>
+      <button class="aba-botao" data-para-aba="2">Aba #2</button>
     </div>
     <div class="abas-conteudo">
       <p>É doce morrer no mar
@@ -113,5 +109,5 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
     </div>
   </div>
 </body>
-
 ```
+
