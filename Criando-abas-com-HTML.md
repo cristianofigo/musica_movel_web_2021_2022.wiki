@@ -114,25 +114,36 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
 Até o atual ponto, a `<div class="abas-conteudo">` exibe o bloco de texto, porém o seu conteúdo não está associado a nenhuma das abas anteriores. Utilizamos também o atributo data para fazer essa associação. Para criar um outro bloco de texto basta definir uma nova div com o mesmo nome de classe: `<div class="abas-conteudo">`. Logo após, podemos adicionar um novo atributo data:
 
 ``` html
-<div class="abas">
-    <div class="abas-barra-navegacao">
-      <button class="aba-botao" data-para-aba="1">Aba #1</button>
-      <button class="aba-botao" data-para-aba="2">Aba #2</button>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  </head>
+  <body>
+    <div class="abas">
+      <div class="abas-barra-navegacao">
+        <button class="botao-aba" data-para-aba="1">Aba #1</button>
+        <button class="botao-aba" data-para-aba="2">Aba #2</button>
+        <button class="botao-aba" data-para-aba="3">Aba #3</button>
+      </div>
+      
+        <div class="abas-conteudo" data-aba="1">
+          <p>A noite que ele não veio foi
+           Foi de tristeza pra mim
+           Saveiro voltou sozinho
+           Triste noite foi pra mim</p>
+        </div>
+        <div class="abas-conteudo" data-aba="2">
+          <p>É doce morrer no mar
+           Nas ondas verdes do mar
+           É doce morrer no mar
+           Nas ondas verdes do mar</p>
+        </div>
     </div>
-    <div class="abas-conteudo" data-aba="1">
-      <p>A noite que ele não veio foi
-         Foi de tristeza pra mim
-         Saveiro voltou sozinho
-         Triste noite foi pra mim</p>
-    </div>
-    <div class="abas-conteudo" data-aba="2">
-      <p>É doce morrer no mar
-         Nas ondas verdes do mar
-         É doce morrer no mar
-         Nas ondas verdes do mar</p>
-    </div>
-  </div>
+  </body>
+</html>
 
 ```
 
-O atributo presente na aba e no conteúdo serão mapeados através dos seus correspondentes valores.
+O atributo presente na aba e no conteúdo serão mapeados através dos seus correspondentes valores. Com isso, terminamos o trabalho dentro do arquivo HTML. Note que mesmo após termos definidos os atributos com os valores correspondendo, os botões ainda não possuem funcionalidade e os conteúdos estão sendo exibidos de forma simultânea. Acontece que o HTML somente é responsável pela estrutura descritiva da página Web. Para modificar as regras de exibição dos conteúdos, estilos e atribuir funcionalidades dinâmicas, precisamos resolver o CSS e o Javascript do nosso modelo.
