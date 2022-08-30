@@ -83,7 +83,7 @@ Essa é a prévia do nosso modelo até então:
 
 ![image](https://user-images.githubusercontent.com/51384440/187306883-6d8a8422-5d0b-4ce0-940d-ae43b7c7134e.png)
 
-A próxima parte da estruturação do html é justamente a construção do bloco de exibição de conteúdos das abas. Seguindo o mesmo princípio da criação de uma div para alocar os elementos da barra de navegação, criaremos uma nova div para alocar os conteúdos de cada aba. Vejamos abaixo:
+A próxima parte da estruturação do html é justamente a construção do bloco de exibição de conteúdos das abas. Seguindo o mesmo princípio da criação de uma div para alocar os elementos da barra de navegação, criaremos uma nova div para alocar os conteúdos de cada aba individualmente. Vejamos abaixo:
 
 ``` html
 <body>
@@ -98,3 +98,5 @@ A próxima parte da estruturação do html é justamente a construção do bloco
 </body>
 
 ```
+
+Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo específico que será associado a uma das abas previamente criadas. Para essa associação também utilizaremos o atributo data  
