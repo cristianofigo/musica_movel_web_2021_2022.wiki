@@ -111,3 +111,26 @@ Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo
 </body>
 ```
 
+Até o atual ponto, a `<div class="abas-conteudo">` exibe o bloco de texto, porém o seu conteúdo não está associado a nenhuma das abas anteriores. Aqui utilizaremos também o atributo data para criar essa associação. O atributo presente na aba e no conteúdo serão mapeados através dos seus correspondentes valores. Criaremos outro bloco de texto com uma div de mesmo nome de classe `<div class="abas-conteudo">` e logo após adicionamos um nome atributo data, assim podemos associar cada aba ao seus respectivo conteúdo. 
+
+``` html
+<div class="abas">
+    <div class="abas-barra-navegacao">
+      <button class="aba-botao" data-para-aba="1">Aba #1</button>
+      <button class="aba-botao" data-para-aba="2">Aba #2</button>
+    </div>
+    <div class="abas-conteudo" data-aba="1">
+      <p>A noite que ele não veio foi
+         Foi de tristeza pra mim
+         Saveiro voltou sozinho
+         Triste noite foi pra mim</p>
+    </div>
+    <div class="abas-conteudo" data-aba="2">
+      <p>É doce morrer no mar
+         Nas ondas verdes do mar
+         É doce morrer no mar
+         Nas ondas verdes do mar</p>
+    </div>
+  </div>
+
+```
