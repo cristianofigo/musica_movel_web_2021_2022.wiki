@@ -99,4 +99,26 @@ A próxima parte da estruturação do html é justamente a construção do bloco
 
 ```
 
-Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo específico que será associado a uma das abas previamente criadas. Para essa associação também utilizaremos o atributo data  
+Ou seja, cada `<div class="abas-conteudo"></div>` criada vai conter um conteúdo específico que será associado a uma das abas previamente criadas. Como exemplo de conteúdo, podemos começar colocando um pequeno bloco de texto dentro da div com a tag `<p></p>` de parágrafo:
+
+``` html
+<body>
+  <div class="abas">
+    <div class="abas-barra-navegacao">
+      <button class="botao-aba" data-para-aba="1">Aba #1</button>
+      <button class="botao-aba" data-para-aba="2">Aba #2</button>
+      <button class="botao-aba" data-para-aba="3">Aba #3</button>
+    </div>
+    <div class="abas-conteudo">
+      <p>Podemos agora compreender de uma maneira nova a relação entre criação e
+         resistência da qual falava Deleuze. Há, em cada ato de criação, algo que resiste
+         e se opõe à expressão. Resistir, do latim sisto, significa etimologicamente “deter,
+         manter parado”, ou “deter-se”. Esse poder que retém e detém a potência no seu
+         movimento em direção ao ato é a impotência, a potência-de-não. A potência é,
+         portanto, um ser ambíguo, que não só pode tanto uma coisa quanto o seu
+         contrário, mas também contém em si uma resistência íntima e irredutível.</p>
+    </div>
+  </div>
+</body>
+
+```
