@@ -5,6 +5,7 @@ Perguntas:
 * Como criar os padrões rítmicos?
 * Como salvar os padrões que o usuario cria?
 * Como inserir samples por URL's públicas?
+- https://editor.p5js.org/bigmths/sketches/yXUHZA-hw
 
 Teste sliders:
 
