@@ -1,0 +1,1 @@
+Transcrever o vídeo em https://www.youtube.com/watch?v=0qMaXgvTukc
