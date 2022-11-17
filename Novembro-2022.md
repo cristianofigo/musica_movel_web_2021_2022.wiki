@@ -21,7 +21,7 @@ a Tone.js pois será com ela que faremos o motor de sequenciamento de fatias de 
 ```html
 <div id="waveform"></div>
 ```
-3) Devemos criar a instância do objeto Wavesurfer:
+3) Devemos criar a instância do objeto Wavesurfer (dentro da tag <script> linha 29 - 34) :
 
 ```javascript
 var wavesurfer = WaveSurfer.create({
