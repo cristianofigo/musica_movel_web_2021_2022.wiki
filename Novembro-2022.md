@@ -82,6 +82,8 @@ https://editor.p5js.org/cristianofigo/sketches/jHKn3oL9e
 - Loops e padrões rítmicos
 - Samples e packs para sequenciador
 
+https://editor.p5js.org/bigmths/sketches/P4Qu-KubA
+
 
 **Letícia**
 
@@ -89,3 +91,7 @@ https://editor.p5js.org/cristianofigo/sketches/jHKn3oL9e
 
 Playlist para mexer com dados e API's abertas:
 https://editor.p5js.org/llelell/collections/k2Cgo_6Fl
+
+Salvar texto
+
+https://editor.p5js.org/llelell/sketches/ygUjejivd
