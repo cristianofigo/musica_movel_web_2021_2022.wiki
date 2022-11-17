@@ -13,3 +13,6 @@ https://editor.p5js.org/cristianofigo/sketches/GkH0JOrQ0
 **Letícia**
 
 - Exemplos e documentação para salvar e recuperar arquivos(.txt e/ou .json)
+
+Playlist para mexer com dados e API's abertas:
+https://editor.p5js.org/llelell/collections/k2Cgo_6Fl
