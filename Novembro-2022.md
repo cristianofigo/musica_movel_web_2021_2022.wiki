@@ -72,6 +72,9 @@ wavesurfer.regions.params.regions[0].end);
     }, "2m");
 Tone.Transport.start();
 ```
+6) Adicionando mais uma track e redefinindo a diagramação do CSS:
+
+https://editor.p5js.org/cristianofigo/sketches/jHKn3oL9e
 
 
 **Matheus**
