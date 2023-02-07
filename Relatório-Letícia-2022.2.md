@@ -124,4 +124,5 @@ Arquivo JSON desse sequenciador:
 
 Para salvar arquivos é relativamente fácil, agora para que os padrões registrados no arquivo JSON sejam lidos pelo sequenciador ao carregados na página ainda é um mistério para mim.
 
+> Ir para o código: [Salvar Sequenciador](https://editor.p5js.org/llelell/sketches/ygUjejivd)
 
