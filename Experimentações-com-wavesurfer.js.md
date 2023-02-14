@@ -77,3 +77,15 @@ https://editor.p5js.org/cristianofigo/sketches/jHKn3oL9e
 7) Exemplo bem comentado sobre diferentes possibilidades com wavesurfer:
 
 https://observablehq.com/d/76df91d9d5788f55
+
+8) exemplo mais simples e comentado:
+
+https://editor.p5js.org/cristianofigo/sketches/cRdeoZ-ah
+
+9) Exemplo com 2 canais diferentes
+
+https://editor.p5js.org/cristianofigo/sketches/o21P2nZoE
+
+TODO:
+- deixar independente os botões de play e pause de cada canal
+- organizar os tamanhos de botões via CSS
